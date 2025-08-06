@@ -1,0 +1,23 @@
+<h1 style="font-size: large;">Container Image Clean-up Notification</h1>
+<h2>
+    The following images have been removed from 
+    {% if acr_name is defined %}
+        {{ acr_name }}
+    {% else %}
+        the ACR
+    {% endif %}
+    :
+</h2>
+<br>
+
+{% for image in deleted_images %}
+&#10060; {{ image }}<br>
+{% endfor %}
+
+<div style="font-size: small;">
+    <br><br>* Images without tags most likely have been updated with a newer version.
+    <br>** This message is generated automatically
+    {% if link_to_pipeline is defined %}
+        <br>  <a href="{{ link_to_pipeline }}">Link to the pipeline run</a>
+    {% endif %}
+</div>

@@ -1,0 +1,21 @@
+{
+    "inputs": {
+        "host": {
+            "connectionName": "shared_teams",
+            "operationId": "PostMessageToConversation",
+            "apiId": "/providers/Microsoft.PowerApps/apis/shared_teams"
+        },
+        "parameters": {
+            "poster": "User",
+            "location": "Channel",
+            "body/recipient/groupId": "d8f8fdc1-a0c4-4299-b922-369ddd85cb3a",
+            "body/recipient/channelId": "19:rpcNZ6YVOT8O61S67kGg66EQNL4qYAP5hhjfxT494lw1@thread.tacv2",
+            "body/messageBody": "<p><strong>Hello</strong>, hello1, <em>hello2, </em><span style=\"color: rgb(26,188,156)\"><em>hello3</em></span></p>",
+            "body/subject": "subject"
+        },
+        "authentication": "@parameters('$authentication')"
+    },
+    "metadata": {
+        "operationMetadataId": "c2831b45-8184-4a50-8345-6477f47d9445"
+    }
+}
